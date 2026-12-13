@@ -84,4 +84,4 @@ une « mémoire » de la conversation.
 
 ## Auteur
 
-Projet réalisé par *<Kadidia Ba>* dans le cadre du mini-projet Python LLM et Ollama.
+Projet réalisé par *Kadidia Ba* dans le cadre du mini-projet Python LLM et Ollama.
